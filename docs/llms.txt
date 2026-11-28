@@ -2,16 +2,18 @@
 
 > Syed Ahmed Haider is an experienced Full-Stack Software & Cloud Engineer and an Infrastructure Architect, doing agentic systems and platforms enablement.
 
-Site: https://syedahmedhaidershah.com/
-Resume: https://syedahmedhaidershah.com/Syed-Ahmed-Haider-Resume.pdf
+## Links
+- [Site](https://syedahmedhaidershah.com/): My Projects, Work History and Skills
+- [Resume](https://syedahmedhaidershah.com/Syed-Ahmed-Haider-Resume.pdf): PDF
+- [GitHub](https://github.com/syedahmedhaidershah)
+- [LinkedIn](https://www.linkedin.com/in/syedahmedhaidershah/)
+
 Contact: syedahmedhaidershah@yahoo.com
-GitHub: https://github.com/syedahmedhaidershah
-LinkedIn: https://www.linkedin.com/in/syedahmedhaidershah/
 
 ## Open source
-- Foundry: control plane for long-running agentic coding. https://github.com/syedahmedhaidershah/foundry
-- MCP Local Ollama: MCP server for local Phi-4-mini inference. https://github.com/syedahmedhaidershah/mcp-local-ollama
-- Screen Mind: Tauri, Rust and React desktop app for screen wellness. https://github.com/syedahmedhaidershah/screen-mind
+- [Foundry](https://github.com/syedahmedhaidershah/foundry): Autonomous Agentic Coding Control Plane
+- [MCP Local Ollama](https://github.com/syedahmedhaidershah/mcp-local-ollama): Phi-4-mini Inference Bridge
+- [Screen Mind](https://github.com/syedahmedhaidershah/screen-mind): Desktop Eye Strain & Screen Wellness
 
 ## Experience
 - Senior Software Engineer, Agoda Services Co. Ltd., Mar 2025 to now
