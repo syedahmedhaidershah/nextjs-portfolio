@@ -1,57 +1,27 @@
-import HeroSection from "./components/HeroSection";
-import Navbar from "./components/Navbar";
-import AboutSection from "./components/AboutSection";
-import ProjectsSection from "./components/ProjectsSection";
-import EmailSection from "./components/EmailSection";
-import Footer from "./components/Footer";
-import AchievementsSection from "./components/AchievementsSection";
-import WorkHistorySection from "./components/WorkHistorySection";
-import BlogSection from "./components/BlogSection";
-import Head from "next/head";
-import data from './assets/data/portfolio.json';
-import { GoogleAnalytics } from '@next/third-parties/google';
-import Link from "next/link";
+import Header from '@/components/Header';
+import Hero from '@/components/Hero';
+import Work from '@/components/Work';
+import Experience from '@/components/Experience';
+import Skills from '@/components/Skills';
+import Contact from '@/components/Contact';
+import DotField from '@/components/DotField';
+import Footer from '@/components/Footer';
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col bg-[#121212]">
-      <Head>
-        {/* <meta name="robots" content="index,follow" />;
-        <meta name="title" content={data.name} />
-        <meta name="description" content={data.metadata.description} />
-        <meta name="keywords" content={data.metadata.keywords.join(",")} />
-        <meta name="author" content={data.name} />
-        <meta charSet="UTF-8"></meta>
-        <title>{data.name}</title> */}
-      </Head>
-      {/* Browser event handlers */}
-      <GoogleAnalytics gaId={data.GAID} />
-      <Navbar />
-      <div className="container mt-32 laptop:mt-20 mx-auto py-4">
-        <HeroSection />
-      </div>
-      <div className="container mt-0 mx-auto px-12 py-0">
-        <AchievementsSection />
-      </div>
-      <div className="container mt-0 mx-auto px-6 py-0">
-        <AboutSection />
-      </div>
-      <div className="container mt-0 mx-auto px-6 py-0">
-        <BlogSection />
-      </div>
-      <div className="text-center mt-8">
-        <Link href="/blog" className="text-blue-500 underline">Visit Blog Page</Link>
-      </div>
-      <div className="container mt-0 mx-auto px-6 py-0">
-        <WorkHistorySection />
-      </div>
-      <div className="container mt-0 mx-auto px-5 md:px-12 py-0">
-        <ProjectsSection />
-      </div>
-      <div className="container mt-0 mx-auto px-12 py-0">
-        <EmailSection />
-      </div>
+    <div id="top">
+      <Header />
+      <main id="main-content">
+        <div className="container"><Hero /></div>
+        <DotField />
+        <div className="container">
+          <Work />
+          <Experience />
+          <Skills />
+          <Contact />
+        </div>
+      </main>
       <Footer />
-    </main>
+    </div>
   );
 }
