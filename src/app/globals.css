@@ -191,7 +191,7 @@ h1, h2, h3 { text-wrap: balance; font-weight: 800; letter-spacing: -0.03em; line
 .proof-figure.counting { color: transparent; }
 .proof-figure.counting::after { content: attr(data-count); content: attr(data-count) / ''; position: absolute; left: 0; top: 0; color: var(--fg); }
 .dot-right { grid-column: span 7; }
-.dot-canvas-box { width: 100%; height: 460px; position: relative; }
+.dot-canvas-box { width: 100%; aspect-ratio: 5 / 4; position: relative; }
 .dot-canvas-box canvas { display: block; width: 100%; height: 100%; }
 
 /* Project filter and cards */
@@ -247,8 +247,8 @@ a.card:hover { transform: translateY(-2px); border-color: var(--card-line-hover)
 @media (max-width: 840px) {
   .dot-grid { display: flex; flex-direction: column; gap: 48px; }
   .dot-left { min-height: 0; gap: 32px; }
-  .dot-figures { gap: 32px; }
-  .dot-canvas-box { height: 320px; }
+  .dot-figures { flex-direction: row; align-items: flex-start; gap: 24px; }
+  .dot-figure-block { flex: 1 1 0; min-width: 0; }
   .dot-band { padding-block: 48px; }
   .hero-band { grid-template-columns: minmax(0, 1fr); }
   .hero-left, .hero-right { grid-column: 1 / -1; }

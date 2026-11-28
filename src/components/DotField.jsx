@@ -95,11 +95,11 @@ export default function DotField() {
       };
     };
 
+    // One even pitch on both axes, grid centred, no jitter, so rows and columns stay straight at any width.
     const geom = () => {
-      const padX = w > 500 ? 12 : 6, padY = h > 350 ? 12 : 6;
-      const uw = w - padX * 2, uh = h - padY * 2;
-      const mj = Math.min(uw / (COLS - 1), uh / (ROWS - 1)) * 0.12;
-      return { padX, padY, uw, uh, mj };
+      const pitch = Math.min((w - 2 * (R * 1.6 + 2)) / (COLS - 1), (h - 2 * (R * 1.6 + 2)) / (ROWS - 1));
+      const uw = pitch * (COLS - 1), uh = pitch * (ROWS - 1);
+      return { padX: (w - uw) / 2, padY: (h - uh) / 2, uw, uh, mj: 0, r: Math.max(1.5, Math.min(R, pitch * 0.3)) };
     };
     const pos = (d, g) => [g.padX + d.u * g.uw + d.jx * g.mj + d.ox, g.padY + d.v * g.uh + d.jy * g.mj + d.oy];
 
@@ -129,8 +129,8 @@ export default function DotField() {
           const d = dots[r * COLS + c];
           if (d.verm) continue;
           const [x, y] = pos(d, g);
-          ctx.moveTo(x + R, y);
-          ctx.arc(x, y, R, 0, Math.PI * 2);
+          ctx.moveTo(x + g.r, y);
+          ctx.arc(x, y, g.r, 0, Math.PI * 2);
         }
         ctx.fill();
       }
@@ -143,7 +143,7 @@ export default function DotField() {
         const a = (0.24 + 0.76 * vp) * (vp > 0 ? 1 : rowA);
         ctx.fillStyle = `rgba(${mix(0)},${mix(1)},${mix(2)},${a.toFixed(3)})`;
         ctx.beginPath();
-        ctx.arc(x, y, R * 1.6, 0, Math.PI * 2);
+        ctx.arc(x, y, g.r * 1.6, 0, Math.PI * 2);
         ctx.fill();
       }
     }
