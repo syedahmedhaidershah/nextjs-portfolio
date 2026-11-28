@@ -1,0 +1,23 @@
+# Syed Ahmed Haider
+
+> Syed Ahmed Haider is an experienced Full-Stack Software & Cloud Engineer and an Infrastructure Architect, doing agentic systems and platforms enablement.
+
+Site: https://syedahmedhaidershah.com/
+Resume: https://syedahmedhaidershah.com/Syed-Ahmed-Haider-Resume.pdf
+Contact: syedahmedhaidershah@yahoo.com
+GitHub: https://github.com/syedahmedhaidershah
+LinkedIn: https://www.linkedin.com/in/syedahmedhaidershah/
+
+## Open source
+- Foundry: control plane for long-running agentic coding. https://github.com/syedahmedhaidershah/foundry
+- MCP Local Ollama: MCP server for local Phi-4-mini inference. https://github.com/syedahmedhaidershah/mcp-local-ollama
+- Screen Mind: Tauri, Rust and React desktop app for screen wellness. https://github.com/syedahmedhaidershah/screen-mind
+
+## Experience
+- Senior Software Engineer, Agoda Services Co. Ltd., Mar 2025 to now
+- Software Engineer, Systems and Backend, 10Up Inc., Aug 2023 to Aug 2024
+- Lead Software Engineer, Backend, CloudPrimero (433 Football), May 2022 to Aug 2023
+- Team Lead Software Engineer, Architect, Liquid Technologies, Sep 2021 to May 2022
+- Lead Software Engineer, Architect, Digitest.nl, Sep 2019 to Sep 2021
+- Senior Software Engineer, Pulsate Technologies, May 2018 to Sep 2019
+- Senior Software Engineer, IoT and Cloud, Integraject, Jul 2015 to May 2018
