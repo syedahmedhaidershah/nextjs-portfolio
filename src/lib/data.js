@@ -8,11 +8,11 @@ export const SITE = {
   email: 'syedahmedhaidershah@yahoo.com',
   github: 'https://github.com/syedahmedhaidershah',
   linkedin: 'https://www.linkedin.com/in/syedahmedhaidershah/',
-  blog: 'https://blog.syedahmedhaidershah.com/',
   resume: '/Syed-Ahmed-Haider-Resume.pdf',
-  tagline: 'I fuel products.',
+  tagline: 'Cloud and AI systems architect',
+  title: 'Syed Ahmed Haider | Cloud and AI systems architect',
   description:
-    'Syed Ahmed Haider designs cloud platforms and control planes for agentic AI systems. 11+ years in distributed systems, Kubernetes and backend engineering.',
+    'Syed Ahmed Haider is an experienced Full-Stack Software & Cloud Engineer and an Infrastructure Architect, doing agentic systems and platforms enablement.',
 };
 
 export const FIRST_JOB_YEAR = 2015;

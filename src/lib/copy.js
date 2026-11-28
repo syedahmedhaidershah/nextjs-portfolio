@@ -39,7 +39,6 @@ export const CONTACT_COPY = {
   links: [
     { label: 'LinkedIn', key: 'linkedin' },
     { label: 'Github', key: 'github' },
-    { label: 'Blog', key: 'blog' },
   ],
 };
 

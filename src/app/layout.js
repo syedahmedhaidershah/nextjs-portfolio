@@ -5,7 +5,7 @@ import { UI_COPY } from '@/lib/copy';
 
 const inter = Inter({ subsets: ['latin'], display: 'swap', weight: ['400', '500', '700', '800'] });
 
-const title = `${SITE.name} | ${SITE.role}`;
+const title = SITE.title;
 
 export const viewport = { width: 'device-width', initialScale: 1 };
 
@@ -33,7 +33,7 @@ const jsonLd = {
       description: SITE.description, image: `${SITE.url}/og.png`,
       worksFor: { '@type': 'Organization', name: 'Agoda Services Co. Ltd.' },
       alumniOf: { '@type': 'CollegeOrUniversity', name: 'Usman Institute of Technology' },
-      sameAs: [SITE.github, SITE.linkedin, SITE.blog],
+      sameAs: [SITE.github, SITE.linkedin],
       knowsAbout: ['Agentic AI', 'Model Context Protocol', 'Control planes', 'Distributed systems', 'Cloud architecture', 'Kubernetes', 'AWS', 'TypeScript', 'Rust'],
     },
     { '@type': 'WebSite', '@id': `${SITE.url}/#website`, url: SITE.url, name: SITE.name, publisher: { '@id': `${SITE.url}/#person` } },
