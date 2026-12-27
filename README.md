@@ -1,30 +1,23 @@
-# Portfolio Website
+# syedahmedhaidershah.com
 
-This is a portfolio website built with Next.js and Tailwind CSS. It showcases your skills, projects, and achievements in an elegant and responsive design.
+Portfolio of Syed Ahmed Haider. Next.js static export, served by GitHub Pages from `docs/` on `main`.
 
-## Installation
+## Work on it
 
-1. Clone the repository: `git clone https://github.com/judygab/nextjs-portfolio.git`
-2. Navigate to the project directory: `cd portfolio-website`
-3. Install the dependencies: `npm install`
+```bash
+npm install
+npm run dev         # http://localhost:4320
+npm run build:docs  # build and copy the site to docs/ (commit docs/ to publish)
+```
 
-## Usage
+## Where things are
 
-1. Start the development server: `npm run dev`
-2. Open your browser and visit `http://localhost:3000` to view the website.
-
-## Dependencies
-
-The following dependencies are required for this project:
-
-- Next.js: A React framework for server-side rendering and static site generation.
-- Tailwind CSS: A highly customizable CSS framework.
-- React: A JavaScript library for building user interfaces.
-- React Icons: A collection of popular icons for React projects.
-- TypeScript: A typed superset of JavaScript that compiles to plain JavaScript.
-- Resend: Resend is the email API for developers.
+- `src/lib/copy.js`: home page text. `src/lib/data.js`: name, links, title, description.
+- `src/lib/pages.js`: About, project pages and articles. Add an entry to add a page.
+- `src/lib/schema.js`: structured data and page metadata.
+- `sitemap.xml` and `llms.txt` are built from those files. Update `SITE.updated` in `data.js` when pages change.
+- `resume/resume.html`: source of the resume PDF in `public/`.
 
 ## License
 
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT). Feel free to use, modify, and distribute the code as per the terms of the license.
-
+[MIT](LICENSE)

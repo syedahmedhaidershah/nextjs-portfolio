@@ -3,16 +3,22 @@ export { CONTACT_COPY } from './copy';
 
 export const SITE = {
   name: 'Syed Ahmed Haider',
-  role: 'Cloud and AI systems architect, software & systems engineer',
+  alternateNames: ['Ahmed Haider', 'Syed Ahmed Haider Shah'],
+  articleAuthor: 'Agents @ Syed Ahmed Haider', // articles are written by AI agents
+  role: 'Cloud and AI systems Engineer & Architect',
   url: 'https://syedahmedhaidershah.com',
   email: 'syedahmedhaidershah@yahoo.com',
   github: 'https://github.com/syedahmedhaidershah',
   linkedin: 'https://www.linkedin.com/in/syedahmedhaidershah/',
+  ogAlt: 'Syed Ahmed Haider. I fuel products.',
+  photo: '/images/syed-ahmed-haider.jpg',
+  company: { name: 'Bifrost5', url: 'https://bifrost5.com/', github: 'https://github.com/bifrost5' },
+  updated: '2026-12-27',
   resume: '/Syed-Ahmed-Haider-Resume.pdf',
-  tagline: 'Cloud and AI systems architect',
-  title: 'Syed Ahmed Haider | Cloud and AI systems architect',
+  tagline: 'Cloud and AI systems Engineer & Architect',
+  title: 'Syed Ahmed Haider | Cloud and AI systems Engineer & Architect',
   description:
-    'Syed Ahmed Haider is an experienced Full-Stack Software & Cloud Engineer and an Infrastructure Architect, doing agentic systems and platforms enablement.',
+    'Syed Ahmed Haider is a cloud and AI systems engineer and architect. He builds agentic AI platforms for enterprises and is the founder of Bifrost5.',
 };
 
 export const FIRST_JOB_YEAR = 2015;

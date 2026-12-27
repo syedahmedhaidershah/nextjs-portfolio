@@ -9,7 +9,7 @@ export default function Experience() {
           <li className="rule-row split-row" key={j.company + j.duration}>
             <p className="meta">{j.duration}</p>
             <div className="split-body">
-              <p className="title">{j.position}</p>
+              <h3 className="title">{j.position}</h3>
               <p className="small muted-text">{j.company}</p>
               {Array.isArray(j.description) ? (
                 <ul className="exp-points">

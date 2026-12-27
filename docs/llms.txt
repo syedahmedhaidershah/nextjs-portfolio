@@ -1,25 +1,39 @@
 # Syed Ahmed Haider
 
-> Syed Ahmed Haider is an experienced Full-Stack Software & Cloud Engineer and an Infrastructure Architect, doing agentic systems and platforms enablement.
+> Syed Ahmed Haider is a cloud and AI systems engineer and architect. He builds agentic AI platforms for enterprises and is the founder of Bifrost5.
 
-## Links
-- [Site](https://syedahmedhaidershah.com/): My Projects, Work History and Skills
+He has worked in software since 2015: first in IoT and web, then backend and cloud systems at large scale, and now agentic AI platforms for enterprises.
+Role: Cloud and AI systems Engineer & Architect. Also known as: Ahmed Haider, Syed Ahmed Haider Shah.
+
+## Profiles
+- [Site](https://syedahmedhaidershah.com/): projects, work history and skills
+- [About](https://syedahmedhaidershah.com/about/): who he is, with questions and answers
+- [GitHub](https://github.com/syedahmedhaidershah): personal profile
+- [LinkedIn](https://www.linkedin.com/in/syedahmedhaidershah/): personal profile
 - [Resume](https://syedahmedhaidershah.com/Syed-Ahmed-Haider-Resume.pdf): PDF
-- [GitHub](https://github.com/syedahmedhaidershah)
-- [LinkedIn](https://www.linkedin.com/in/syedahmedhaidershah/)
+- [Bifrost5](https://bifrost5.com/): the company he founded
+- [Bifrost5 on GitHub](https://github.com/bifrost5): company code
 
 Contact: syedahmedhaidershah@yahoo.com
 
-## Open source
-- [Foundry](https://github.com/syedahmedhaidershah/foundry): Autonomous Agentic Coding Control Plane
+## Projects
+- [Foundry](https://syedahmedhaidershah.com/projects/foundry/): How Syed Ahmed Haider built Foundry, an open source control plane that keeps AI coding agents working through long, multi-day software jobs.
+- [EdgeKit](https://syedahmedhaidershah.com/projects/edgekit/): Why Syed Ahmed Haider built EdgeKit, an open source tool that puts apps online from your own hardware and keeps them private by default.
+- [Marketing Studio](https://syedahmedhaidershah.com/projects/marketing-studio/): Marketing Studio by Bifrost5 turns one idea into films, posts and copy. Syed Ahmed Haider on why every step shows its price and waits for approval.
+- [Cortex](https://syedahmedhaidershah.com/projects/cortex/): Cortex by Bifrost5 connects AI agents and platforms, so a change reaches the work it affects while that work is still running. Coming soon.
 - [MCP Local Ollama](https://github.com/syedahmedhaidershah/mcp-local-ollama): Phi-4-mini Inference Bridge
 - [Screen Mind](https://github.com/syedahmedhaidershah/screen-mind): Desktop Eye Strain & Screen Wellness
 
+## Writing
+- [How to bring agentic AI into an enterprise](https://syedahmedhaidershah.com/writing/enterprise-agentic-ai-adoption/): A practical order for enterprise agentic AI adoption: pick one workflow, set limits, check every result, measure, then build the shared platform.
+- [What is an agentic coding control plane?](https://syedahmedhaidershah.com/writing/agentic-coding-control-plane/): An agentic coding control plane runs AI coding agents over long jobs: it schedules tasks, keeps state, isolates work and checks every result.
+- [How to give a coding agent a local model with MCP and Ollama](https://syedahmedhaidershah.com/writing/mcp-server-local-llm-ollama/): Use a small Model Context Protocol (MCP) server to pass simple prompts from Claude Code, Cursor or Gemini CLI to a local model in Ollama.
+
 ## Experience
-- Senior Software Engineer, Agoda Services Co. Ltd., Mar 2025 to now
-- Software Engineer, Systems and Backend, 10Up Inc., Aug 2023 to Aug 2024
-- Lead Software Engineer, Backend, CloudPrimero (433 Football), May 2022 to Aug 2023
-- Team Lead Software Engineer, Architect, Liquid Technologies, Sep 2021 to May 2022
-- Lead Software Engineer, Architect, Digitest.nl, Sep 2019 to Sep 2021
-- Senior Software Engineer, Pulsate Technologies, May 2018 to Sep 2019
-- Senior Software Engineer, IoT and Cloud, Integraject, Jul 2015 to May 2018
+- Senior Software Engineer, Agoda Services Co. Ltd., March 2025 - Present
+- Software Engineer - Systems & Backend, 10Up Inc., Aug 2023 - Aug 2024
+- Lead Software Engineer - Backend, CloudPrimero (433 Football x CP), May 2022 - Aug 2023
+- Team Lead Software Engineer, Architect, Liquid Technologies, Sep 2021 - May 2022
+- Lead Software Engineer, Architect, Digitest.nl, Sep 2019 - Sep 2021
+- Senior Software Engineer, Pulsate Technologies, May 2018 - Sep 2019
+- Senior Software Engineer - IoT & Cloud, Integraject, Jul 2015 - May 2018

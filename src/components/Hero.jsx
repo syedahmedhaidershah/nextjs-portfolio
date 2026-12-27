@@ -5,7 +5,7 @@ export default function Hero() {
   const mail = `mailto:${SITE.email}?subject=${encodeURIComponent(EMAIL_SUBJECT)}`;
   return (
     <section className="hero">
-      <h1 className="display">{HERO_COPY.h1}<span className="dot settle">.</span></h1>
+      <h1 className="display"><span className="hero-name">{HERO_COPY.name}</span>{' '}{HERO_COPY.h1}<span className="dot settle">.</span></h1>
       <div className="hero-band">
         <div className="hero-left">
           <p className="lead">{HERO_COPY.subline()}</p>

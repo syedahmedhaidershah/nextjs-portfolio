@@ -13,8 +13,15 @@ export const NAV_COPY = [
   { id: 'contact', label: 'Contact' },
 ];
 
+// Pages, shown after the section links.
+export const PAGE_NAV = [
+  { href: '/about/', label: 'About' },
+  { href: '/writing/', label: 'Writing' },
+];
+
 export const HERO_COPY = {
-  h1: 'Cloud and AI systems architect',
+  name: 'Syed Ahmed Haider',
+  h1: 'Cloud and AI systems Engineer & Architect',
   subline: () =>
     'I am an experienced Full-Stack Software & Cloud Engineer and an Infrastructure Architect, doing agentic systems and platforms enablement.',
   email: 'Email me',
@@ -34,7 +41,7 @@ export const SECTION_TITLES = {
 export const CONTACT_COPY = {
   heading: "Let's Connect",
   paragraph:
-    "I'm currently not open to new opportunities, though my inbox is always open. Whether you have a question or just want to say hi, I'll try my best to get back to you!",
+    "I'm open to talks, collaboration and questions on agentic AI, and my inbox is always open. Whether you have a question or just want to say hi, I'll try my best to get back to you!",
   email: 'Email me',
   links: [
     { label: 'LinkedIn', key: 'linkedin' },
@@ -58,6 +65,7 @@ export const PROJECTS = [
       'Deterministic validation, isolated git worktrees, and distributed state machine orchestration.',
     ],
     href: 'https://github.com/syedahmedhaidershah/foundry',
+    page: '/projects/foundry/',
     duration: '2025-Present',
   },
   {
@@ -72,6 +80,7 @@ export const PROJECTS = [
     plate: true,
     region: 'Bifrost5',
     href: 'https://bifrost5.com/edgekit/',
+    page: '/projects/edgekit/',
     status: 'bifrost5.com/edgekit',
     duration: '2026',
   },
@@ -88,7 +97,23 @@ export const PROJECTS = [
     video: 'ms-film-hero.mp4',
     region: 'Bifrost5',
     href: 'https://bifrost5.com/marketing-studio/',
+    page: '/projects/marketing-studio/',
     status: 'bifrost5.com/marketing-studio',
+    duration: '2026',
+  },
+  {
+    title: 'Cortex',
+    subtitle: 'Agents and workflows that react to change as it happens',
+    description: [
+      'Connects agents and platforms, so a change reaches the work it affects while that work is still running.',
+      'Agents working near a change hear about it. The rest are left alone.',
+    ],
+    tags: ['Cloud'],
+    image: 'cortex.svg',
+    region: 'Bifrost5',
+    href: 'https://bifrost5.com/cortex/',
+    page: '/projects/cortex/',
+    status: 'Coming soon',
     duration: '2026',
   },
   {
