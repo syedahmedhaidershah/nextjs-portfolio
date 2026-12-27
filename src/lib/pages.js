@@ -139,7 +139,7 @@ export const PROJECT_PAGES = [
 
 export const WRITING = {
   title: 'Writing on agentic AI',
-  description: 'Articles by Syed Ahmed Haider on agentic AI platforms, enterprise adoption, coding control planes and the Model Context Protocol (MCP).',
+  description: 'Articles by Agents @ Syed Ahmed Haider on agentic AI platforms, enterprise adoption, coding control planes and the Model Context Protocol (MCP).',
   lead: 'Short, practical articles on agentic AI platforms, enterprise adoption and MCP.',
 };
 
@@ -193,7 +193,7 @@ export const ARTICLES = [
       ] },
       { h: 'How is it different from an agent framework?', p: ['A framework helps you build an agent. A control plane runs agents that already exist. You can swap the agent and keep the plan, the state and the checks.'] },
       { h: 'Why check with rules before AI?', p: ['Asking a second model to review the first is slow, costs money and can give a different answer each time. Many checks do not need a model: does the file exist, does the project build, do the tests pass? Run those first, and use a model only for what is left.'] },
-      { h: 'How does Foundry do it?', p: ['Foundry is the control plane I built. A scheduler promotes tasks when their dependencies are met. Workers run them in separate git worktrees. State is stored in DragonflyDB. A deterministic validator checks each result first and calls a helper agent only when the evidence is unclear. When something is ambiguous, Foundry halts and does not guess.'] },
+      { h: 'How does Foundry do it?', p: ['Foundry is the control plane Syed Ahmed Haider built. A scheduler promotes tasks when their dependencies are met. Workers run them in separate git worktrees. State is stored in DragonflyDB. A deterministic validator checks each result first and calls a helper agent only when the evidence is unclear. When something is ambiguous, Foundry halts and does not guess.'] },
       { h: 'When do you not need one?', p: ['If your work fits in one sitting and you read every change yourself, a coding agent in your editor is enough. A control plane starts to pay off when jobs last for days, several agents run at once, or you want to step away while they work.'] },
     ],
     related: [{ label: 'Foundry project page', href: '/projects/foundry/' }, { label: 'Cortex project page', href: '/projects/cortex/' }],

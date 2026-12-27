@@ -53,13 +53,13 @@ export const projectGraph = (p) => {
 export const articleGraph = (a) => {
   const path = `/writing/${a.slug}/`;
   return graph(
-    { '@type': 'BlogPosting', '@id': abs(`${path}#article`), headline: a.title, description: a.description, datePublished: a.date, dateModified: a.updated || a.date, inLanguage: 'en', image: abs('/og.png'), author: { '@type': 'Person', '@id': PERSON_ID, name: SITE.name, url: abs('/about/') }, publisher: person, mainEntityOfPage: abs(path) },
+    { '@type': 'BlogPosting', '@id': abs(`${path}#article`), headline: a.title, description: a.description, datePublished: a.date, dateModified: a.updated || a.date, inLanguage: 'en', image: abs('/og.png'), author: { '@type': 'Organization', name: SITE.articleAuthor, url: abs('/about/') }, publisher: person, mainEntityOfPage: abs(path) },
     crumbs([['Home', '/'], ['Writing', '/writing/'], [a.title, path]]),
   );
 };
 
 export const writingGraph = (w, articles) => graph(
-  { '@type': 'CollectionPage', '@id': abs('/writing/'), url: abs('/writing/'), name: w.title, description: w.description, isPartOf: { '@id': WEBSITE_ID }, author: person, hasPart: articles.map((a) => ({ '@id': abs(`/writing/${a.slug}/#article`) })) },
+  { '@type': 'CollectionPage', '@id': abs('/writing/'), url: abs('/writing/'), name: w.title, description: w.description, isPartOf: { '@id': WEBSITE_ID }, publisher: person, hasPart: articles.map((a) => ({ '@id': abs(`/writing/${a.slug}/#article`) })) },
   crumbs([['Home', '/'], ['Writing', '/writing/']]),
 );
 

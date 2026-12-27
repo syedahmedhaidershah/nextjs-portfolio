@@ -23,7 +23,7 @@ export default function Article({ params }) {
       <article>
         <h1 className="page-title">{a.title}</h1>
         <p className="small byline">
-          {PAGE_COPY.by} <Link href="/about/" rel="author">{SITE.name}</Link>. {PAGE_COPY.published} <time dateTime={a.date}>{a.date}</time>
+          {PAGE_COPY.by} <Link href="/about/" rel="author">{SITE.articleAuthor}</Link>. {PAGE_COPY.published} <time dateTime={a.date}>{a.date}</time>
         </p>
         <p className="lead">{a.lead}</p>
         <Sections items={a.sections} />

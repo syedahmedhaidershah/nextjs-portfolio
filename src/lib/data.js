@@ -4,6 +4,7 @@ export { CONTACT_COPY } from './copy';
 export const SITE = {
   name: 'Syed Ahmed Haider',
   alternateNames: ['Ahmed Haider', 'Syed Ahmed Haider Shah'],
+  articleAuthor: 'Agents @ Syed Ahmed Haider', // articles are written by AI agents
   role: 'Cloud and AI systems Engineer & Architect',
   url: 'https://syedahmedhaidershah.com',
   email: 'syedahmedhaidershah@yahoo.com',
