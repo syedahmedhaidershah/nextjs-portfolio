@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import { PROJECTS, SECTION_TITLES, UI_COPY, FILTERS, CARD_COPY } from '@/lib/copy';
+import Link from 'next/link';
 import { withBase } from '@/lib/data';
 
 function CardMedia({ p, svg }) {
@@ -35,7 +36,7 @@ function CardMedia({ p, svg }) {
         <video ref={ref} muted loop playsInline preload="none" aria-hidden="true" tabIndex={-1}
           poster={withBase(`/images/${p.image}`)} width="640" height="360" />
       ) : (
-        <img src={withBase(`/images/${p.image}`)} alt="" width="640" height="360" />
+        <img src={withBase(`/images/${p.image}`)} alt={`${p.title}: ${p.subtitle}`} width="640" height="360" loading="lazy" decoding="async" />
       )}
     </div>
   );
@@ -52,7 +53,7 @@ function Card({ p, id }) {
       <div className="card-body">
         <h3 className="card-title" id={id}>
           {p.title}
-          {linked && <span className="sr-only"> {UI_COPY.newTab}</span>}
+          {linked && !p.page && <span className="sr-only"> {UI_COPY.newTab}</span>}
         </h3>
         <p className="card-subtitle">{p.subtitle}</p>
         <ul className="card-bullets">
@@ -74,6 +75,7 @@ function Card({ p, id }) {
       </div>
     </>
   );
+  if (p.page) return <Link className="card" href={p.page} aria-labelledby={id}>{inner}</Link>;
   return linked ? (
     <a className="card" href={p.href} target="_blank" rel="noopener noreferrer" aria-labelledby={id}>{inner}</a>
   ) : (

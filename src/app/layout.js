@@ -2,6 +2,8 @@ import './globals.css';
 import { Inter } from 'next/font/google';
 import { SITE } from '@/lib/data';
 import { UI_COPY } from '@/lib/copy';
+import { siteGraph } from '@/lib/schema';
+import JsonLd from '@/components/JsonLd';
 
 const inter = Inter({ subsets: ['latin'], display: 'swap', weight: ['400', '500', '700', '800'] });
 
@@ -17,27 +19,12 @@ export const metadata = {
   title,
   description: SITE.description,
   alternates: { canonical: '/' },
-  robots: { index: true, follow: true },
+  robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
   openGraph: {
     type: 'website', url: SITE.url, siteName: SITE.name, title, description: SITE.description,
-    images: [{ url: '/og.png', width: 1200, height: 630, alt: `${SITE.name}, ${SITE.tagline}` }],
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: SITE.ogAlt }],
   },
   twitter: { card: 'summary_large_image', title, description: SITE.description, images: ['/og.png'] },
-};
-
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'Person', '@id': `${SITE.url}/#person`, name: SITE.name, jobTitle: SITE.role, url: SITE.url,
-      description: SITE.description, image: `${SITE.url}/og.png`,
-      worksFor: { '@type': 'Organization', name: 'Agoda Services Co. Ltd.' },
-      alumniOf: { '@type': 'CollegeOrUniversity', name: 'Usman Institute of Technology' },
-      sameAs: [SITE.github, SITE.linkedin],
-      knowsAbout: ['Agentic AI', 'Model Context Protocol', 'Control planes', 'Distributed systems', 'Cloud architecture', 'Kubernetes', 'AWS', 'TypeScript', 'Rust'],
-    },
-    { '@type': 'WebSite', '@id': `${SITE.url}/#website`, url: SITE.url, name: SITE.name, publisher: { '@id': `${SITE.url}/#person` } },
-  ],
 };
 
 export default function RootLayout({ children }) {
@@ -49,7 +36,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className={inter.className}>
         <a href="#main-content" className="skip-link">{UI_COPY.skip}</a>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <JsonLd data={siteGraph} />
         {children}
       </body>
     </html>

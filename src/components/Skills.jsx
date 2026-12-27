@@ -13,7 +13,7 @@ export default function Skills() {
               {g.items.map((it) => (
                 <li className="chip" key={it.name}>
                   {it.icon && (
-                    <span className="chip-tile"><img src={withBase(`/icons/${it.icon}`)} alt="" width="20" height="20" /></span>
+                    <span className="chip-tile"><img src={withBase(`/icons/${it.icon}`)} alt="" width="20" height="20" loading="lazy" /></span>
                   )}
                   {it.name}
                 </li>
